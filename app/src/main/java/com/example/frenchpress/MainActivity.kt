@@ -57,8 +57,8 @@ private const val REST_SECONDS = 5 * 60
 
 // While counting down, the screen dims after this long without a touch
 private const val DIM_AFTER_SECONDS = 10
-private const val DIM_BRIGHTNESS = 0.01f // backlight, 0 to 1: roughly 5% on the phone's slider
-private const val DIM_SHADE = 0.6f // extra darkening drawn over the app, 0 to 1
+private const val DIM_BRIGHTNESS = 0.03f // backlight, 0 to 1: higher is brighter
+private const val DIM_SHADE = 0.3f // extra darkening drawn over the app, 0 to 1
 
 private val Cream = Color(0xFFF6ECE2)
 private val Dark = Color(0xFF1B1412)
